@@ -1,6 +1,6 @@
 # Deadlines
 
-Checked 2026-12-05. Cairo conversions use Africa/Cairo (UTC+02:00 in December).
+Rechecked 2026-12-05 around 16:09 Cairo. Cairo conversions use Africa/Cairo (UTC+02:00 in December).
 
 | Event | Time | Evidence and status |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ Checked 2026-12-05. Cairo conversions use Africa/Cairo (UTC+02:00 in December).
 | IEEE narrative and overall entry closes | 13 Dec 2026, 23:59 EST, **14 Dec 2026, 06:59 Cairo** | Verified. Both components form a complete Phase 1 entry. [Rules §§5–6](https://ieeeht.org/wp-content/uploads/2026/10/GenAI-for-Good-Challenge_-Cities-Edition-2026-Official-Rules.pdf#page=2), [FAQ p. 5](https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf#page=5) |
 | Zindi technical upload | **14 Dec 2026, 06:29 Cairo** (13 Dec 2026, 23:29 EST) | Verified in the live Close tooltip in a Cairo-time browser. [Zindi Info](https://zindi.world/competitions/GenAI-for-Good-Challenge) |
 | Zindi final-submission selection | **14 Dec 2026, 06:59 Cairo** (13 Dec 2026, 23:59 EST) | Verified separately in the same tooltip. The last 30 minutes are for selection. [Zindi Info](https://zindi.world/competitions/GenAI-for-Good-Challenge) |
-| Team formation | Final five days locked for new members. Plan on accepted invitations before **9 Dec at 06:29 Cairo** | Calculated by subtracting five days from upload close. The platform does not display a separate formation timestamp. Confirm the applied freeze in Zindi. [Zindi Teams and collaboration](https://zindi.world/competitions/GenAI-for-Good-Challenge) |
+| Team formation | Final five days locked for new members. Plan on accepted invitations before **9 Dec at 06:29 Cairo** | Calculated by subtracting five days from upload close. The public tooltip displays upload and selection only. Ask which timestamp anchors the final-five-days rule and verify accepted invitations in the signed-in portal. [Zindi Teams and collaboration](https://zindi.world/competitions/GenAI-for-Good-Challenge) |
 | External dataset declaration | 30 Nov 2026 | Past. Use supplied and officially approved data. [Zindi Data](https://zindi.world/competitions/GenAI-for-Good-Challenge/data) |
 | Leaderboard reveal | 31 Jan 2027 shown on timeline | Displayed date. [Zindi Info](https://zindi.world/competitions/GenAI-for-Good-Challenge) |
 | Provisional top-100 code delivery | 48 hours from organiser email. A separate discretionary review may require response in 24 hours | Event-driven. [Zindi Submissions and winning and Monitoring](https://zindi.world/competitions/GenAI-for-Good-Challenge) |

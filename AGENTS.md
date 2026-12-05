@@ -15,7 +15,7 @@ Pristina Urban Intelligence is an independent project for the Pristina transit r
 
 ## Current project state
 
-See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/ACCEPTANCE-MATRIX.md), and [handover](docs/HANDOVER.md). The first milestone bootstraps a public repository for project administration. GitHub determines the current remote SHA and CI for the current commit. Persist the most recent prior verified SHA and run in the handover after each cycle. Eligibility and qualification are pending.
+See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/ACCEPTANCE-MATRIX.md), and [handover](docs/HANDOVER.md). The first milestone bootstraps a public repository for project administration. GitHub determines the current remote SHA and CI for the current commit. Persist the most recent prior verified SHA and run in the handover after each cycle. The prior verified main SHA is `c76dbb0a2b8deb09b6cb57f3a99f06a94f1d4ec7` with [successful CI](https://github.com/nexvary/P-Urban/actions/runs/47485377731). Eligibility and qualification are pending.
 
 ## Master roadmap
 
@@ -29,14 +29,15 @@ See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/AC
 | RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Public rules, official brief, organiser answers and live Zindi close tooltip | PARTIAL | Obtain gated files, verify team and resolve authoring rights |
 | REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Public reuse summary and internal snapshot audit | VERIFIED | Carry forward independent implementation decisions |
 | DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Six synthetic preflight tests. Zindi downloads require sign-in | BLOCKED | Obtain the official package via authorised access |
-| PROP-01 | P5 | Prepare Pristina narrative against the brief | English draft and Arabic review mapped to actual form, verified team facts and funding terms | English and Arabic drafts completed in private workspace | PARTIAL | Await current form prompts and team details |
+| PROP-01 | P5 | Prepare Pristina narrative against the brief | English draft and Arabic review mapped to actual form, verified team facts and funding terms | Revised English v2 draft, existing Arabic draft and public-criteria map | PARTIAL | Owner supplies IEEE Preview and verifies team details |
+| FORMAT-01 | P1 | Check preflight structure on synthetic fixtures | Pass ID coverage, order, UTF-8 and Evidence checks on a 600-section fixture and reject invalid fixtures | Six local tests passed. Official sample and actual candidate pending | PARTIAL | Compare the checker against the authorised sample |
 | BASE-01 | P1 | Build runnable assessment after DATA-01 and rule clearance | Validate clean rerun, provenance, model budget and full delivery format | Private baseline and test report | NOT_STARTED | Confirm tool rules and input schema |
 
 Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED, BLOCKED, FAILED and DEFERRED. VERIFIED requires observed acceptance evidence.
 
 ## Next action
 
-Resume DATA-01 as soon as the official Zindi package is available via authorised access. Identify the exact inputs, validate hashes and source attribution, preserve Train/Test separation and verify the official sample. Use the acceptance matrix and Zindi Data rules. In parallel, verify roster, tool use, publication timing and the Funding Portal form.
+Resume DATA-01 when the owner makes the authorised Zindi downloads available. The first unavailable file is `Train.csv`. Run the inventory, reconcile hashes and licences with the manifest, preserve Train/Test separation and validate the sample format before the baseline. The owner should confirm accepted roster status and supply IEEE Preview; the narrative can be fitted to its actual fields independently of the assessment. The owner has draft questions for the organisers on Codex and the precise team freeze. Keep entry drafts, official inputs and validation receipts outside Git.
 
 ## Session recovery protocol
 
