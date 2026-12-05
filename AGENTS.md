@@ -25,17 +25,17 @@ See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/AC
 
 | ID | Priority | Description and dependency | Acceptance and required verification | Evidence | Status | Next action |
 | --- | --- | --- | --- | --- | --- | --- |
-| BOOT-01 | P0 | Initialise public repository | Publish administration files and verify GitHub SHA and CI | Local Git checks, Gitleaks and GitHub Actions | IMPLEMENTED | Push and inspect the workflow |
-| RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Competition and acceptance documents | IN_PROGRESS | Verify platform-specific constraints |
-| REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Read-only inspection and reuse matrix | NOT_STARTED | Review candidates |
-| DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Private data inventory | NOT_STARTED | Obtain the official package |
+| BOOT-01 | P0 | Initialise public repository | Publish administration files and verify GitHub SHA and CI | Matching remote SHA and successful GitHub Actions run in handover | VERIFIED | Recheck after changes |
+| RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Public rules, official brief, organiser answers and live Zindi close tooltip | PARTIAL | Obtain gated files, verify team and resolve authoring rights |
+| REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Read-only inspection and reuse matrix | IN_PROGRESS | Finalise classification without disclosing private details |
+| DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Zindi sample redirects to sign-in | BLOCKED | Obtain the official package via authorised access |
 | BASE-01 | P1 | Build runnable assessment after DATA-01 and rule clearance | Validate clean rerun, provenance, model budget and full delivery format | Private baseline and test report | NOT_STARTED | Confirm tool rules and input schema |
 
 Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED, BLOCKED, FAILED and DEFERRED. VERIFIED requires observed acceptance evidence.
 
 ## Next action
 
-Complete RULE-01 because the requirements determine eligible tooling and scope. Work in `docs/competition/`. Trace each requirement to its primary source, check portal deadlines independently, and record unavailable evidence. Close the public review after every known requirement has a source and explicit status.
+Close REUSE-01 while the official assessment pack and eligibility evidence are pending. Record the inspected revisions and licence dispositions. Check that the public diff contains no private implementation evidence and no code from the audited repositories. Resume DATA-01 when authorised files arrive.
 
 ## Session recovery protocol
 
