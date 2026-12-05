@@ -7,6 +7,6 @@
 | REUSE-01 | Read-only snapshots and verified [reuse decisions](reuse/REUSE-MATRIX.md). No imported code | VERIFIED |
 | DATA-01 | Owner reports 188/188 source members verified on Windows. Existing receipt and actual schema await authorised device access | PARTIAL |
 | FORMAT-01 | Six synthetic checker tests including 600 sections. Actual sample, Test and submission receipt pending | PARTIAL |
-| BASE-01 | Offline prototype passed seven synthetic tests. Official Train run, format adaptation and quality measures pending | PARTIAL |
+| BASE-01 | Starter notebook reviewed and format adapted. Nine synthetic tests passed. Official sample, Train run and quality measures pending | PARTIAL |
 | PROP-01 | Verified Question List and protected v2. All 37 printed fields mapped mechanically. Internal diagram and combined CV pass local file checks. Actual answers, outstanding role allocations, authoring rules and portal attachment verification pending | PARTIAL |
 | QUAL-01 | Official eligibility, submission and results | NOT_STARTED |
