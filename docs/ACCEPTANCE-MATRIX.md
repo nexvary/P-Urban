@@ -8,5 +8,5 @@
 | DATA-01 | Preflight passed six synthetic tests. Zero of seven confirmed local files. Official manifest, licence and provenance checks pending | BLOCKED |
 | FORMAT-01 | Six synthetic checker tests including 600 sections. Actual sample, Test and submission receipt pending | PARTIAL |
 | BASE-01 | Clean run, answer provenance, model budgets, fixture and official format checks | NOT_STARTED |
-| PROP-01 | Verified Question List and protected v2. All 37 printed fields mapped mechanically. Internal PDF and single CV pass local file checks. Actual answers, co-applicant CV, confirmed roles and authoring rules pending | PARTIAL |
+| PROP-01 | Verified Question List and protected v2. All 37 printed fields mapped mechanically. Internal diagram and combined CV pass local file checks. Actual answers, outstanding role allocations, authoring rules and portal attachment verification pending | PARTIAL |
 | QUAL-01 | Official eligibility, submission and results | NOT_STARTED |

@@ -7,6 +7,6 @@
 | Official rules review | PARTIAL. [Public rules and separate upload deadlines verified](competition/DEADLINES.md). Authoring permissions and restricted materials pending |
 | Reuse audit | VERIFIED. Four inspected snapshots, no direct reuse approved. [Audit summary](reuse/REPOSITORY-AUDIT.md) |
 | Competition inputs | BLOCKED until authorised data package is available. Private preflight passed six synthetic tests |
-| Proposal | PARTIAL. English and Arabic drafts were prepared for internal review. The IEEE form and two-person Zindi roster are verified. Protected draft recovered. Private mechanical field review and diagram prepared. Exact responses, combined CV, team roles and authoring guidance remain pending |
+| Proposal | PARTIAL. English and Arabic drafts were prepared for internal review. The IEEE form and two-person Zindi roster are verified. Protected draft recovered. Private mechanical field review and diagram prepared. Combined CV passes local checks. Exact responses, remaining team roles, portal validation and authoring guidance remain pending |
 | Technical result and qualification | Pending, no score recorded |
 | Licence | Decision pending competition and rights review |
