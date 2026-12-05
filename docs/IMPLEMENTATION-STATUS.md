@@ -5,6 +5,7 @@
 | Repository | Public, initially empty, default branch main, write permission reported by GitHub |
 | Bootstrap files | VERIFIED, [initial CI passed](https://github.com/nexvary/P-Urban/actions/runs/47484635720) |
 | Official rules review | PARTIAL. [Public rules and separate upload deadlines verified](competition/DEADLINES.md). Authoring permissions and restricted materials pending |
+| Reuse audit | VERIFIED. Four inspected snapshots, no direct reuse approved. [Audit summary](reuse/REPOSITORY-AUDIT.md) |
 | Competition inputs | BLOCKED until authorised data package is available |
 | Technical result and qualification | Pending, no score recorded |
 | Licence | Decision pending competition and rights review |

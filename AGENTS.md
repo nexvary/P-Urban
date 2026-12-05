@@ -27,15 +27,16 @@ See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/AC
 | --- | --- | --- | --- | --- | --- | --- |
 | BOOT-01 | P0 | Initialise public repository | Publish administration files and verify GitHub SHA and CI | Matching remote SHA and successful GitHub Actions run in handover | VERIFIED | Recheck after changes |
 | RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Public rules, official brief, organiser answers and live Zindi close tooltip | PARTIAL | Obtain gated files, verify team and resolve authoring rights |
-| REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Read-only inspection and reuse matrix | IN_PROGRESS | Finalise classification without disclosing private details |
+| REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Public reuse summary and internal snapshot audit | VERIFIED | Carry forward independent implementation decisions |
 | DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Zindi sample redirects to sign-in | BLOCKED | Obtain the official package via authorised access |
+| PROP-01 | P5 | Prepare Pristina narrative against the brief | English draft and Arabic review mapped to actual form, verified team facts and funding terms | Official brief and private draft work | IN_PROGRESS | Await current form prompts and team details |
 | BASE-01 | P1 | Build runnable assessment after DATA-01 and rule clearance | Validate clean rerun, provenance, model budget and full delivery format | Private baseline and test report | NOT_STARTED | Confirm tool rules and input schema |
 
 Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED, BLOCKED, FAILED and DEFERRED. VERIFIED requires observed acceptance evidence.
 
 ## Next action
 
-Close REUSE-01 while the official assessment pack and eligibility evidence are pending. Record the inspected revisions and licence dispositions. Check that the public diff contains no private implementation evidence and no code from the audited repositories. Resume DATA-01 when authorised files arrive.
+Resume DATA-01 as soon as the official Zindi package is available via authorised access. Identify the exact inputs, validate hashes and source attribution, preserve Train/Test separation and verify the official sample. Use the acceptance matrix and Zindi Data rules. In parallel, verify roster, tool use, publication timing and the Funding Portal form.
 
 ## Session recovery protocol
 
