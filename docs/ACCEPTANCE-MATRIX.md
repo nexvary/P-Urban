@@ -5,8 +5,8 @@
 | BOOT-01 | Core files, Git whitespace, Gitleaks, matching remote ref and [successful GitHub Actions](https://github.com/nexvary/P-Urban/actions/runs/47484635720) | VERIFIED |
 | RULE-01 | Source register with primary links, verified platform cutoffs and tracked gated evidence | PARTIAL |
 | REUSE-01 | Read-only snapshots and verified [reuse decisions](reuse/REUSE-MATRIX.md). No imported code | VERIFIED |
-| DATA-01 | Preflight passed six synthetic tests. Zero of seven confirmed local files. Official manifest, licence and provenance checks pending | BLOCKED |
+| DATA-01 | Owner reports 188/188 source members verified on Windows. Existing receipt and actual schema await authorised device access | PARTIAL |
 | FORMAT-01 | Six synthetic checker tests including 600 sections. Actual sample, Test and submission receipt pending | PARTIAL |
-| BASE-01 | Clean run, answer provenance, model budgets, fixture and official format checks | NOT_STARTED |
+| BASE-01 | Offline prototype passed seven synthetic tests. Official Train run, format adaptation and quality measures pending | PARTIAL |
 | PROP-01 | Verified Question List and protected v2. All 37 printed fields mapped mechanically. Internal diagram and combined CV pass local file checks. Actual answers, outstanding role allocations, authoring rules and portal attachment verification pending | PARTIAL |
 | QUAL-01 | Official eligibility, submission and results | NOT_STARTED |
