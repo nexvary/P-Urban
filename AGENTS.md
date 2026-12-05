@@ -1,0 +1,52 @@
+# P-Urban engineering handbook
+
+## Project identity
+
+Pristina Urban Intelligence is an independent project for the Pristina transit route review use case of the IEEE GenAI for Good Challenge: Cities Edition. Its prospective users are municipal mobility planners and authorised transit staff. The public GitHub repository is [nexvary/P-Urban](https://github.com/nexvary/P-Urban). Planners retain responsibility for operational decisions.
+
+## Engineering principles
+
+- **Completion before expansion.** Close evidence and submission gates before adding platform features.
+- **Evidence before claims.** Cite rules, source versions, tests and exact Git revisions.
+- **Reproducibility.** Pin dependencies, model revision and input digests. Record seeds, runtime and hardware.
+- **Security and privacy by design.** Keep restricted datasets, credentials and private audit evidence out of Git. Review access, logs and release contents.
+- **Responsible AI and human oversight.** Ground outputs in sources, disclose gaps and require planner judgement.
+- **Open-source compliance and provenance.** Record licences and attribution per component and source. Confirm the publication window with the organisers before publishing entrant materials.
+
+## Current project state
+
+See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/ACCEPTANCE-MATRIX.md), and [handover](docs/HANDOVER.md). The first milestone bootstraps a public repository for project administration. GitHub determines the current remote SHA and CI for the current commit. Persist the most recent prior verified SHA and run in the handover after each cycle. Eligibility and qualification are pending.
+
+## Master roadmap
+
+[Master roadmap](docs/MASTER-ROADMAP.md) defines stages, dependencies, deliverables, exit tests and successors. Priorities run from eligibility and timelines (P0), to runnable evaluation (P1), correctness (P2), validation (P3), reproducibility (P4), proposal (P5), prototype (P6), and field deployment (P7).
+
+## Task queue
+
+| ID | Priority | Description and dependency | Acceptance and required verification | Evidence | Status | Next action |
+| --- | --- | --- | --- | --- | --- | --- |
+| BOOT-01 | P0 | Initialise public repository | Publish administration files and verify GitHub SHA and CI | Local Git checks, Gitleaks and GitHub Actions | IMPLEMENTED | Push and inspect the workflow |
+| RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Competition and acceptance documents | IN_PROGRESS | Verify platform-specific constraints |
+| REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Read-only inspection and reuse matrix | NOT_STARTED | Review candidates |
+| DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Private data inventory | NOT_STARTED | Obtain the official package |
+| BASE-01 | P1 | Build runnable assessment after DATA-01 and rule clearance | Validate clean rerun, provenance, model budget and full delivery format | Private baseline and test report | NOT_STARTED | Confirm tool rules and input schema |
+
+Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED, BLOCKED, FAILED and DEFERRED. VERIFIED requires observed acceptance evidence.
+
+## Next action
+
+Complete RULE-01 because the requirements determine eligible tooling and scope. Work in `docs/competition/`. Trace each requirement to its primary source, check portal deadlines independently, and record unavailable evidence. Close the public review after every known requirement has a source and explicit status.
+
+## Session recovery protocol
+
+1. Read AGENTS.md, the acceptance matrix and handover in full.
+2. Inspect local status, history, current branch and remote refs. Compare local HEAD and GitHub's branch SHA.
+3. Check the last test evidence and GitHub Actions run for the exact SHA.
+4. Find open tasks and resume from Next Action. Reopen VERIFIED work only with a recorded reason.
+5. Record changes to the engineering plan in the decision log.
+
+## Update policy
+
+After each milestone, record the state, tests, evidence, blockers and next task in this file and the acceptance matrix. Verify the remote ref and CI after push. A commit cannot record its own SHA. Keep a link to the current GitHub history and record the last verified SHA and CI result in the next update.
+
+Owner approval is required for paid resources, an existing licence change, release of personal or confidential data, formal contest submission, legal or financial agreements, ownership changes, sensitive credentials and production infrastructure changes.

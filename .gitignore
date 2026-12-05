@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+/data/
+/private/
+/artifacts/
+/submissions/
+/models/
+.ipynb_checkpoints/
