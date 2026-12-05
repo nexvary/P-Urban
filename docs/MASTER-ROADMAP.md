@@ -13,5 +13,5 @@
 | 08 | Validate resident feedback synthesis | Topic evidence, deduplication and redaction for municipal workflow | Check provenance, privacy and sampling limitations | NOT_STARTED | 09 |
 | 09 | Evaluate and optimise | Register experiments, failure modes, timing and resource use | Reproduce chosen result from pinned settings and permitted inputs | NOT_STARTED | 10 |
 | 10 | Prepare technical delivery | Freeze outputs, check all IDs, record digests and rehearse reproducibility | Valid local artifact and owner-ready handoff | NOT_STARTED | Owner submission |
-| 11 | Prepare narrative in parallel after scope review | English proposal and Arabic internal review, draft budget and outcome measures | Map to portal questions and confirm team facts and budget | IN_PROGRESS | Owner submission |
+| 11 | Prepare narrative in parallel after scope review | English proposal and Arabic internal review, draft budget and outcome measures | Map to portal questions and confirm team facts and budget | PARTIAL | Owner submission |
 | 12 | Develop prototype and pilot after organiser selection | Municipal data and access agreements, validation, deployment and handover | Obtain acceptance evidence and sign-offs for authorised stage | DEFERRED | Field operation |
