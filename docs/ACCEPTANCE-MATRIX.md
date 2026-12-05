@@ -8,5 +8,5 @@
 | DATA-01 | Preflight passed six synthetic tests. Official manifest, licence and provenance checks pending | BLOCKED |
 | FORMAT-01 | Six synthetic checker tests including 600 sections. Actual sample, Test and submission receipt pending | PARTIAL |
 | BASE-01 | Clean run, answer provenance, model budgets, fixture and official format checks | NOT_STARTED |
-| PROP-01 | English v2 and public-criteria map prepared. Portal prompts and limits, confirmed team, authoring rules and budget approval pending | PARTIAL |
+| PROP-01 | IEEE Question List limits and two accepted Zindi members verified. Protected English v2 retrieval, field alignment, authoring rules and budget approval pending | PARTIAL |
 | QUAL-01 | Official eligibility, submission and results | NOT_STARTED |
