@@ -5,6 +5,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
@@ -16,6 +17,8 @@ jobs:
           for file in AGENTS.md README.md SECURITY.md docs/MASTER-ROADMAP.md docs/ACCEPTANCE-MATRIX.md docs/IMPLEMENTATION-STATUS.md docs/DECISION-LOG.md docs/HANDOVER.md; do
             test -s "$file" || exit 1
           done
+      - name: Test the submission validator on synthetic inputs
+        run: python3 -m unittest discover -s tests -v
       - name: Scan repository history for secrets
         shell: bash
         run: |
