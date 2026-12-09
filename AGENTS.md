@@ -37,7 +37,7 @@ Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED,
 
 ## Next action
 
-Use Linux for the competition run. See [final submission execution](docs/FINAL-SUBMISSION-EXECUTION.md) for the recovered integration base, tests, evidence and current blockers. The validator passed all 13 tests on Linux. The official inputs, private Binder checkout and protected Pristina draft are unavailable in this Linux workspace. Resume from verified team-approved copies, validate the official sample, then run Train and freeze a baseline for the full Test batch. The prior Windows checks are historical evidence. No official questions have been processed in this Linux session.
+Use GitHub Actions on Linux for repository verification. The public workflow exercises the submission validator with synthetic inputs. For competition execution, first locate an approved copy of the Binder source and dependencies and confirm the permitted way to provide the official files to a team-only GitHub environment. Once available, verify the official sample, run Train and benchmark a small inference-only batch before scheduling all 600 questions. See [final submission execution](docs/FINAL-SUBMISSION-EXECUTION.md) for the recovery record and execution requirements.
 
 ## Session recovery protocol
 
