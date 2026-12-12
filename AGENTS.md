@@ -15,7 +15,7 @@ Pristina Urban Intelligence is an independent project for the Pristina transit r
 
 ## Current project state
 
-See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/ACCEPTANCE-MATRIX.md), and [handover](docs/HANDOVER.md). The first milestone bootstraps a public repository for project administration. GitHub determines the current remote SHA and CI for the current commit. Persist the most recent prior verified SHA and run in the handover after each cycle. The prior verified main SHA is `bcdd755bfacfa7f939b200c16fea47a00ce8b47e` with [successful CI](https://github.com/nexvary/P-Urban/actions/runs/47550812008). The Zindi roster has two accepted teammates and no pending invitations. Full eligibility and qualification remain pending.
+See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/ACCEPTANCE-MATRIX.md), and [handover](docs/HANDOVER.md). This repository covers public administration. The 12 December handover supersedes earlier task notes. GitHub determines the current remote SHA and CI for the current commit. Persist the most recent prior verified SHA and run in the handover after each cycle. The prior verified main SHA is `bcdd755bfacfa7f939b200c16fea47a00ce8b47e` with [successful CI](https://github.com/nexvary/P-Urban/actions/runs/47550812008). The Zindi roster has two accepted teammates and no pending invitations. Full eligibility and qualification remain pending.
 
 ## Master roadmap
 
@@ -28,16 +28,16 @@ See [implementation status](docs/IMPLEMENTATION-STATUS.md), [acceptance](docs/AC
 | BOOT-01 | P0 | Initialise public repository | Publish administration files and verify GitHub SHA and CI | Matching remote SHA and successful GitHub Actions run in handover | VERIFIED | Recheck after changes |
 | RULE-01 | P0 | Read official competition material | Register public sources and unresolved items with impact | Public rules, official brief, organiser answers and live Zindi close tooltip | PARTIAL | Resolve authoring rights and confirm the exact team-freeze time |
 | REUSE-01 | P0 | Review four named repositories with read access | Pin inspected revisions and record licence disposition | Public reuse summary and internal snapshot audit | VERIFIED | Carry forward independent implementation decisions |
-| DATA-01 | P1 | Intake authorised competition files after RULE-01 | Produce inventory, hashes, data dictionary and schema/quality checks | Owner reports Windows PASS with 188 matched source files, nine Train cases and 600 ordered Test IDs. Existing receipt is on the participant device | PARTIAL | Open the receipt and compare actual files on the authorised Windows device |
+| DATA-01 | P1 | Preserve private intake | Verify identity before use | Private custody | PARTIAL | Check provenance at release gate |
 | PROP-01 | P5 | Prepare Pristina narrative against the brief | English draft and Arabic review mapped to actual form, verified team facts and funding terms | Question List and English v2 verified. Private 37-field review and diagram prepared. Combined team CV verified locally within limit | PARTIAL | Confirm outstanding role allocation and writing guidance, then count exact field answers |
 | FORMAT-01 | P1 | Check preflight structure on synthetic fixtures | Pass ID coverage, order, UTF-8 and Evidence checks on a 600-section fixture and reject invalid fixtures | Six local tests passed. Official sample and actual candidate pending | PARTIAL | Compare the checker against the authorised sample |
-| BASE-01 | P1 | Build runnable assessment after DATA-01 and rule clearance | Validate clean rerun, provenance, model budget and full delivery format | Starter notebook statically reviewed. Adapted private preflight passed nine synthetic tests | PARTIAL | Bind approved package files and manifests on Windows, qualify the run, then evaluate nine Train cases |
+| BASE-01 | P1 | Private qualification | Separate synthetic verification from assessment clearance | Private review | BLOCKED | Obtain written ruling |
 
 Supported statuses are NOT_STARTED, IN_PROGRESS, PARTIAL, IMPLEMENTED, VERIFIED, BLOCKED, FAILED and DEFERRED. VERIFIED requires observed acceptance evidence.
 
 ## Next action
 
-Resume on the authorised Windows device by opening the existing PASS receipt in the participant Downloads area and matching the actual files to the privately reviewed `StarterNotebook.ipynb` schema. The owner reports 188 matching source members and 600 Test IDs in sample order. Reuse the receipt and repeat member inventory only if archive or manifest identity changes. The supplied notebook was reviewed without running its cells. The offline preflight implements its declared columns and submission structure. Confirm them against the actual sample. The private Windows preflight is documented in the handover. Configure the real schema, preserve Train/Test separation and verify the tool-use conditions before running Train. The Windows device was offline during the latest session. The IEEE Question List and the protected English v2 have been verified. The private mechanical review lists all 37 preview fields and counts the existing excerpts. The combined team CV has passed local format and size checks. Obtain the reported role allocation from the owner and confirm authoring guidance before final field text and portal review. The organiser inquiries remain unsent. Keep entry drafts, official inputs and validation receipts outside Git.
+Keep all entry materials private. Review the written organizer ruling on historical usage and eligibility before any further assessment work. Require separate owner approval for submission. Check the signed-in submission history and counters. Continue the team-authored IEEE application independently. See the [coding assistance clarification](https://zindi.world/competitions/GenAI-for-Good-Challenge/discussions/37357).
 
 ## Session recovery protocol
 
@@ -52,3 +52,7 @@ Resume on the authorised Windows device by opening the existing PASS receipt in 
 After each milestone, record the state, tests, evidence, blockers and next task in this file and the acceptance matrix. Verify the remote ref and CI after push. A commit cannot record its own SHA. Keep a link to the current GitHub history and record the last verified SHA and CI result in the next update.
 
 Owner approval is required for paid resources, an existing licence change, release of personal or confidential data, formal contest submission, legal or financial agreements, ownership changes, sensitive credentials and production infrastructure changes.
+
+## EMERGENCY RECOVERY ROADMAP
+
+Preserve prior evidence and cumulative usage. Freeze the private candidate separately. Verify recovery, ordered output, evidence replay and reproducibility on independent synthetic inputs. Keep official evaluation blocked pending clearance. Review the application and attachments before the separate deadlines.

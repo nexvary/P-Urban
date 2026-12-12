@@ -1,5 +1,11 @@
 # Master roadmap
 
+## 12 December 2026
+
+The current release gate is written eligibility review. Synthetic recovery and replay checks passed privately. They establish no official score. Keep the IEEE application moving with team-authored content and a review of the proposed GENIE.AI integration. Earlier status entries below are historical.
+
+## Earlier planning record
+
 | Phase | Goal and prerequisite | Tasks and deliverables | Exit check | State | Next |
 | --- | --- | --- | --- | --- | --- |
 | 00 | Start from verified GitHub repository | Handbook, acceptance, status, security, decision records and CI | Local checks and matching remote SHA with successful CI | VERIFIED | 01 |

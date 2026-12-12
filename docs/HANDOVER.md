@@ -1,5 +1,11 @@
 # Engineering handover
 
+## 12 December 2026
+
+The current release gate is written eligibility review. Synthetic recovery and replay checks passed privately. They establish no official score. Keep the IEEE application moving with team-authored content and a review of the proposed GENIE.AI integration. Earlier status entries below are historical. The reviewed main revision was `70c7906115dcf776e29f8609193694e9e212c947`. The workflow lookup returned no run for that revision. Check the [Actions history](https://github.com/nexvary/P-Urban/actions) for subsequent changes.
+
+## Earlier planning record
+
 The initial repository was empty. Find the current remote SHA in [GitHub commit history](https://github.com/nexvary/P-Urban/commits/main/) and match it to its [workflow run](https://github.com/nexvary/P-Urban/actions).
 
 Resume at the next action in [AGENTS.md](../AGENTS.md). Bootstrap remote SHA `caa4ddcca9d785834686d67fc2adf8de50db122d` matched the local commit. Git whitespace and secret scanning passed in [its GitHub Actions run](https://github.com/nexvary/P-Urban/actions/runs/47484635720). Keep the competition package, entrant material, and private repository review evidence in access-controlled storage.

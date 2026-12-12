@@ -1,5 +1,11 @@
 # Implementation status
 
+## 12 December 2026
+
+The current release gate is written eligibility review. Synthetic recovery and replay checks passed privately. They establish no official score. Keep the IEEE application moving with team-authored content and a review of the proposed GENIE.AI integration. Earlier status entries below are historical.
+
+## Earlier planning record
+
 | Item | Status |
 | --- | --- |
 | Repository | Public, initially empty, default branch main, write permission reported by GitHub |
